@@ -83,7 +83,7 @@ def search_docs(query: str, limit: int = 8) -> dict[str, Any]:
     files: list[Path] = []
     if DOCS_ROOT.is_dir():
         files.extend(p for p in DOCS_ROOT.rglob("*.md") if p.is_file())
-    for extra in (PLUGIN_ROOT / "README.md", PLUGIN_ROOT / "MCP集成方案.md"):
+    for extra in (PLUGIN_ROOT / "README.md", PLUGIN_ROOT / "MCP集成方案.md", PLUGIN_ROOT / "NOTICE.md"):
         if extra.is_file():
             files.append(extra)
     seen: set[str] = set()

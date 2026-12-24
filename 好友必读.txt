@@ -14,3 +14,6 @@ l2d-split-mcp 拆箱说明
 
 本仓库已内置拆分标准，在 docs\ 目录。
 不要把 config.json、原始 PSD、workspace 里的导出结果提交或转发。
+
+本工具是独立项目，与 Live2D Inc. 无官方关系。请只拆你有权使用的 PSD。
+版权、商标和官方文档摘要说明见 NOTICE.md。

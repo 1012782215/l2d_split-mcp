@@ -1,10 +1,12 @@
 # l2d-split-mcp
 
-Live2D 拆分 MCP。打开分层 PSD，一次只拆一层，产出给建模用的部件层。
+面向 Live2D® Cubism 建模前拆分的 MCP。打开分层 PSD，一次只拆一层，产出给建模用的部件层。
+
+本项目是独立工具，与 Live2D Inc. 无隶属、赞助或官方认可关系。Live2D、Cubism 及相关名称是 Live2D Inc. 的商标。完整说明见 [NOTICE.md](NOTICE.md)。
 
 宿主可以是 Cursor、Claude Desktop、OpenCode，或其他支持 MCP stdio 的客户端。看图和出方案由宿主完成，本进程只执行工具。
 
-本仓库可以单独使用，不附带样例人设图。PSD 放在任意可读取路径即可。
+本仓库可以单独使用，不附带样例人设图。请只处理你有权使用的 PSD。PSD 放在任意可读取路径即可。
 
 ## 先看哪份说明
 
@@ -15,13 +17,14 @@ Live2D 拆分 MCP。打开分层 PSD，一次只拆一层，产出给建模用�
 | [MCP集成方案.md](MCP集成方案.md) | 要接到客户端的人 | Cursor / Claude / OpenCode 接入、工具顺序、排错 |
 | [docs/notes/02-art-split.md](docs/notes/02-art-split.md) | 助手或建模的人 | 建模能用的拆分标准 |
 | [docs/notes/07-character-profiles.md](docs/notes/07-character-profiles.md) | 助手 | 先判断人设，再决定启用哪些校验 |
+| [NOTICE.md](NOTICE.md) | 所有人 | 非官方声明、文档版权、商标和素材责任 |
 
 助手也可以调用 `split_knowledge` 读取同一套内置文档。
 
 ## 这个工具做什么、不做什么
 
 - 做：打开 PSD、按部件拆层、合并线稿填色、检查拆分结果、保存拆分稿、导出查看用图集。
-- 不做：自动补画、直接生成 Cubism 载入用 PSD、改写你给的原始 PSD。
+- 不做：自动补画、直接生成 Live2D Cubism 载入用 PSD、改写你给的原始 PSD。
 - `modeling_ready=true` 只表示当前人设下的拆层红线通过，不等于遮挡已经补完。大转头、张嘴前仍要按 `paint_gap_checklist` 补画。
 
 ## 安装
@@ -102,3 +105,7 @@ Live2D 拆分 MCP。打开分层 PSD，一次只拆一层，产出给建模用�
 ```powershell
 .\.venv\Scripts\python.exe tests\smoke_stdio.py "D:\path\to\file.psd"
 ```
+
+## 版权与商标
+
+详见 [NOTICE.md](NOTICE.md)。`docs/reference/` 中的官方手册摘要只保留要点和原文链接，原文版权归 Live2D Inc.。

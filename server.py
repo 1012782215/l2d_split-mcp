@@ -38,7 +38,8 @@ SERVER_NAME = "l2d-split-mcp"
 SERVER_VERSION = "0.7.9"
 
 SERVER_INSTRUCTIONS = (
-    "Live2D 拆分 MCP。一次只拆一层，拆成建模能单独驱动的部件。"
+    "面向 Live2D Cubism 建模前拆分的独立 MCP，与 Live2D Inc. 无官方关系。"
+    "只处理用户有权使用的 PSD。一次只拆一层，拆成建模能单独驱动的部件。"
     "用户给出 PSD 路径后直接 open_psd。需要找文件时再用 list_materials。"
     "流程：open_psd → analyze_profile 给人设确认 → list_layers → preview_layer → "
     "split_layer(confirmed=false) 预览 → 用户确认后再 split_layer(confirmed=true) → "
@@ -55,7 +56,8 @@ SERVER_INSTRUCTIONS = (
     "modeling_ready 为 false 时，save_psd 和 export_texture 的结果都不能当作建模可用成品。"
     "modeling_ready 为 true 也只表示拆层红线通过，不表示遮挡已补完。check_split 会返回 paint_gap_checklist（含补画说明与 prompt_zh/prompt_en），未补画就大动作必露洞。"
     "本 MCP 不自动补画；用户应在 PS/CSP 手改，或用其他图像 MCP 按清单提示词生成透明底补丁贴回部件层。"
-    "导出的是素材拆分稿和查看用图集，还不是 Cubism 载入用 PSD。"
+    "导出的是素材拆分稿和查看用图集，还不是 Live2D Cubism 载入用 PSD。"
+    "版权与商标说明见 NOTICE.md。"
     "拆分标准与用户操作说明已内置在 docs/；不确定时调用 split_knowledge（list/read/search）。"
 )
 

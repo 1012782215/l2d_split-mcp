@@ -43,6 +43,12 @@
       "title": "MCP 集成与工具顺序",
       "path": "../MCP集成方案.md",
       "tags": ["MCP", "工具"]
+    },
+    {
+      "id": "notice",
+      "title": "版权与商标说明",
+      "path": "../NOTICE.md",
+      "tags": ["版权", "商标", "非官方"]
     }
   ]
 }

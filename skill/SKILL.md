@@ -7,6 +7,8 @@ description: Operates the l2d-split-mcp Live2D splitting MCP. Use when the user 
 
 本 MCP 只执行拆分。推理在宿主完成。拆分目标是建模能单独驱动的部件层，不是矩形碎块。
 
+本工具是独立项目，与 Live2D Inc. 无官方关系。只处理用户有权使用的 PSD。版权与商标说明见仓库根目录 `NOTICE.md`。
+
 专业拆分标准：调用 **`split_knowledge`**（`action=read`, `topic=art-split`），或人读 `docs/notes/02-art-split.md`。人设校验见 `topic=character-profiles`。给第一次使用者：`topic=user-guide`。
 
 ## 知识库工具

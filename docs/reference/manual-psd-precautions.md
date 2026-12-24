@@ -4,6 +4,7 @@
 - 原文：https://docs.live2d.com/zh-CHS/cubism-editor-manual/precautions-for-psd-data/
 - 页面更新：2025-08-26
 - 抓取：2026-12-24
+- 版权：原文版权归 Live2D Inc. 所有。本文件只保存摘要和出处链接，不替代官方手册。
 
 ## 摘要
 
