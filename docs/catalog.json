@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "l2d-split-mcp 内置拆分知识库。打包插件时随附，无需主仓库 doc/。",
+  "description": "l2d-split-mcp 内置拆分知识库。",
   "topics": [
     {
       "id": "user-guide",

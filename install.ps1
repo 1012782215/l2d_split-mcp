@@ -140,7 +140,7 @@ print('MCP handshake ok', body['result']['serverInfo']['version'])
 "@
 
 Write-Host "安装完成"
-Write-Host "Cursor MCP: $(Join-Path $Root '.cursor\mcp.json')（只发插件包时请用 Cursor 打开 split-mcp 文件夹）"
+Write-Host "Cursor MCP: $(Join-Path $Root '.cursor\mcp.json')（请用 Cursor 打开本仓库根目录）"
 if ($ProjectRoot -ne $Root) {
     Write-Host "上级项目 MCP: $(Join-Path $ProjectRoot '.cursor\mcp.json')"
 }

@@ -56,8 +56,7 @@ SERVER_INSTRUCTIONS = (
     "modeling_ready 为 true 也只表示拆层红线通过，不表示遮挡已补完。check_split 会返回 paint_gap_checklist（含补画说明与 prompt_zh/prompt_en），未补画就大动作必露洞。"
     "本 MCP 不自动补画；用户应在 PS/CSP 手改，或用其他图像 MCP 按清单提示词生成透明底补丁贴回部件层。"
     "导出的是素材拆分稿和查看用图集，还不是 Cubism 载入用 PSD。"
-    "拆分标准与用户操作说明已内置在 docs/；不确定时调用 split_knowledge（list/read/search），"
-    "朋友只装插件包也能让宿主读到同一套知识。"
+    "拆分标准与用户操作说明已内置在 docs/；不确定时调用 split_knowledge（list/read/search）。"
 )
 
 TOOLS: dict[str, dict[str, Any]] = {
@@ -263,7 +262,7 @@ TOOLS: dict[str, dict[str, Any]] = {
         "handler": lambda args: save_psd.run(str(args.get("path", "") or "")),
     },
     "split_knowledge": {
-        "description": "读取插件内置拆分知识库（随包 docs/）。action=list 列 topic；read+topic 读全文；search+query 搜关键词。给朋友只发插件时用这个，不必依赖主仓库 doc/。",
+        "description": "读取内置拆分知识库 docs/。action=list 列 topic；read+topic 读全文；search+query 搜关键词。",
         "schema": {
             "type": "object",
             "properties": {
