@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+config.json
+.cursor/
+material/
+*.psd
+*.psb
+workspace/sessions/*
+workspace/previews/*
+workspace/exports/*
+!workspace/sessions/.gitkeep
+!workspace/previews/.gitkeep
+!workspace/exports/.gitkeep

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "description": "l2d-split-mcp 内置拆分知识库。打包插件时随附，无需主仓库 doc/。",
+  "topics": [
+    {
+      "id": "user-guide",
+      "title": "用户使用指南（拆箱即用）",
+      "path": "用户使用指南.md",
+      "tags": ["安装", "流程", "朋友"]
+    },
+    {
+      "id": "art-split",
+      "title": "拆分与 PSD（建模可用标准）",
+      "path": "notes/02-art-split.md",
+      "tags": ["标准", "部件", "补画", "顺序"]
+    },
+    {
+      "id": "character-profiles",
+      "title": "人设类型与拆分校验",
+      "path": "notes/07-character-profiles.md",
+      "tags": ["人设", "校验", "通用"]
+    },
+    {
+      "id": "official-divide",
+      "title": "官方：关于素材拆分",
+      "path": "reference/manual-divide-material.md",
+      "tags": ["官方", "两份PSD"]
+    },
+    {
+      "id": "official-import",
+      "title": "官方：如何制作载入 PSD",
+      "path": "reference/manual-import-psd.md",
+      "tags": ["官方", "Cubism", "载入"]
+    },
+    {
+      "id": "official-precautions",
+      "title": "官方：创建 PSD 的注意事项",
+      "path": "reference/manual-psd-precautions.md",
+      "tags": ["官方", "格式", "蒙版"]
+    },
+    {
+      "id": "integration",
+      "title": "MCP 集成与工具顺序",
+      "path": "../MCP集成方案.md",
+      "tags": ["MCP", "工具"]
+    }
+  ]
+}

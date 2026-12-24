@@ -1,0 +1,10 @@
+l2d-split-mcp 拆箱说明
+====================
+
+1. 安装 Python 3.10+（勾选 Add to PATH）
+2. 双击 install.cmd
+3. Cursor 打开【本文件夹 split-mcp】，启用 MCP：l2d-split-mcp
+4. 详细步骤：docs\用户使用指南.md
+5. 对 AI 助手：可先 split_knowledge topic=user-guide，再 open_psd 拆你的 PSD 绝对路径
+
+内置拆分标准在 docs\ 目录，不必再装主项目知识库。

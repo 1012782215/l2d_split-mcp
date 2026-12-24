@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "l2d-split-mcp": {
+      "command": "REPLACE_AFTER_INSTALL_PYTHON",
+      "args": [
+        "REPLACE_AFTER_INSTALL_SERVER"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONIOENCODING": "utf-8",
+        "L2D_WORKSPACE_DIR": "REPLACE_AFTER_INSTALL_WORKSPACE"
+      }
+    }
+  }
+}
